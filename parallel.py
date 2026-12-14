@@ -12,6 +12,7 @@ def merge_score_dicts(existing :dict , newupdate : dict) -> dict:
         return newupdate 
     return {**existing , **newupdate}
 
+# ** unpack the dictionary |
 #create a state 
 class AnalyzerState(TypedDict):
     raw_text : str 

@@ -24,6 +24,7 @@ def editor_node(state :pipelinestate) -> dict:
         "Fix any grammatical errors, spelling mistakes, and smooth out the transition flow "
         "while keeping the core message intact. Return only the edited text.\n\n"
         f"Text:\n{state['raw_input']}"
+        
     )
     response = llm.invoke(prompt)
 
